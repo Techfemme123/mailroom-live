@@ -20,6 +20,7 @@ Mailroom is a command-line tool for one newsletter, Techfemmestudio Newsletter. 
 - When the code uses something new, show me that piece first and ask me to predict what it does.
 - Teach me a concept before using it.
 - We use PRIMM-AI+ (below). One small step at a time.
+- Behaviors first. I give the expected answers, you write them as checks, show them failing, then write the code.
 - Write my predictions in `notes/predictions.md`.
 
 ## PRIMM-AI+
