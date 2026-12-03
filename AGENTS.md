@@ -43,8 +43,9 @@ Predict before you run, every time. A guess made after seeing the output is not 
 | 13.5 | `and`, `or`, `not`; empty values (`""`, `None`, `0`); fallback with `or`; `while`; `+=` |
 | 13.6 | Functions, parameters, `return`, type signatures; pure functions; `assert` |
 | 13.7 | Lists, `len`; dictionaries and records; `KeyError`, `IndexError`, `.get(key, default)`; `sorted()` with `key=` and `reverse=True` |
+| 13.8 | Text from a file: `Path(...).read_text(encoding="utf-8")` (recognise, not write); `.split("\n")`, `.split(",")`; pieces are still text; line endings `\n` and `\r`; `.strip()`; suspect invisible characters when matching text does not match |
 
-**Not learned yet:** reading files (13.8), dates (13.9), reading error reports (13.10), test-first workflow and tools such as pytest (13.11), judgment (13.12). Classes, exception handling and imported modules for sending mail are also new.
+**Not learned yet:** dates (13.9), reading error reports (13.10), test-first workflow and tools such as pytest (13.11), judgment (13.12). Classes, exception handling and imported modules for sending mail are also new.
 
 ## Setup and commands
 - Python 3.15 (pinned in `.python-version`).
@@ -60,7 +61,7 @@ Predict before you run, every time. A guess made after seeing the output is not 
 - `uv.lock`: exact dependency versions (commit it, do not edit by hand)
 - `.venv/`: local environment (never commit)
 
-`uv` generated some setup (the `src` layout, `pyproject.toml`) that goes beyond lesson 13.7.
+`uv` generated some setup (the `src` layout, `pyproject.toml`) that goes beyond lesson 13.8.
 
 ## Git
 - Public GitHub repository `mailroom-live`, branch `main`.
