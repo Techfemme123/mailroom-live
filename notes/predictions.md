@@ -6,3 +6,4 @@ Write the prediction before running. Fill in the rest afterwards.
 |---|---|---|---|---|
 | 2026-12-04 | `uv run try_it.py` (`import` example) | Check 1 passes and "first check passed" prints. Check 2 fails because `shout("gift")` gives "gift!", so Python stops with `AssertionError` and "second check passed" never prints. | "first check passed" printed, then `AssertionError` at line 5. The second message did not print. | They did not differ. |
 | 2026-12-04 | `uv run say.py tea gift` (`sys.argv` example) | Line 1 prints 3 because the list is `["say.py", "tea", "gift"]`. Line 2 prints tea because `sys.argv[1]` is tea. | Printed `3`, then `tea`. | They did not differ. |
+| 2026-12-04 | `.append()` example: append "Ana" and "Ben" to an empty list, then `print(names)` and `print(len(names))` | `print(names)` shows `['Ana', 'Ben']` and `len(names)` shows 2. | Not run yet. | |

@@ -4,9 +4,17 @@ from pathlib import Path
 
 # Turn the file's text into a list of rows. Each row is a list of text values.
 def get_rows(text: str) -> list[list[str]]:
-    rows = [line.strip().split(",") for line in text.split("\n") if line.strip()]
+    rows: list[list[str]] = []
+    for line in text.split("\n"):
+        if line.strip():
+            rows.append(line.strip().split(","))
+
     # Leave out the heading row
-    return [row for row in rows if not row[0] == "first_name"]
+    data_rows: list[list[str]] = []
+    for row in rows:
+        if not row[0] == "first_name":
+            data_rows.append(row)
+    return data_rows
 
 
 def count_total(text: str) -> int:
@@ -14,8 +22,12 @@ def count_total(text: str) -> int:
 
 
 def count_group(text: str, group: str) -> int:
-    # Position 3 is the group column
-    return len([row for row in get_rows(text) if row[3] == group])
+    count = 0
+    for row in get_rows(text):
+        # Position 3 is the group column
+        if row[3] == group:
+            count += 1
+    return count
 
 
 # This part runs only when you type the word "subscribers"
