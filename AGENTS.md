@@ -15,7 +15,7 @@ Mailroom is a command-line tool for one newsletter, Techfemmestudio Newsletter. 
 3. Commit and push after every step.
 
 ## How I learn
-- I have completed up to **13.7** and I update this number as I learn.
+- I have completed up to **13.8** and I update this number as I learn.
 - Write only with what I have learned. If something new would help, stop and tell me its name in one line, and I decide.
 - When the code uses something new, show me that piece first and ask me to predict what it does.
 - Teach me a concept before using it.
