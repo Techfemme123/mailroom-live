@@ -45,6 +45,7 @@ Predict before you run, every time. A guess made after seeing the output is not 
 | 13.6 | Functions, parameters, `return`, type signatures; pure functions; `assert` |
 | 13.7 | Lists, `len`; dictionaries and records; `KeyError`, `IndexError`, `.get(key, default)`; `sorted()` with `key=` and `reverse=True` |
 | 13.8 | Text from a file: `Path(...).read_text(encoding="utf-8")` (recognise, not write); `.split("\n")`, `.split(",")`; pieces are still text; line endings `\n` and `\r`; `.strip()`; suspect invisible characters when matching text does not match |
+| Mailroom Step 1 | `.append()` to add an item to the end of a list |
 
 **Not learned yet:** dates (13.9), reading error reports (13.10), test-first workflow and tools such as pytest (13.11), judgment (13.12). Classes, exception handling and imported modules for sending mail are also new.
 
