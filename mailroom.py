@@ -30,6 +30,15 @@ def count_group(text: str, group: str) -> int:
     return count
 
 
+def count_consent(text: str, consent: str) -> int:
+    count = 0
+    for row in get_rows(text):
+        # Position 5 is the consent column
+        if row[5] == consent:
+            count += 1
+    return count
+
+
 # This part runs only when you type the word "subscribers"
 if len(sys.argv) > 1 and sys.argv[1] == "subscribers":
     text = Path("data/subscribers.csv").read_text(encoding="utf-8")
