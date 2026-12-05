@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
