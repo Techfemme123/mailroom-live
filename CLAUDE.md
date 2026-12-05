@@ -14,3 +14,4 @@ This folder is also an email studio: a place for planning and writing email camp
 - Write in plain English.
 - Never send email to real people.
 - Ask me before deleting anything.
+@brand/voice.md
