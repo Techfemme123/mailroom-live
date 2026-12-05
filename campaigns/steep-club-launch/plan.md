@@ -73,18 +73,18 @@ All are at the decision stage for an offer they have already shown interest in. 
 
 ## 5. Content calendar
 
-| Week | Date | Email | Goes to | Notes | Status |
-|---|---|---|---|---|---|
-| Before | by 31 Dec | Setup and checks | n/a | Signup page, groups, tracking, all week 1 copy | Not started |
-| 1 | Mon 4 Jan | E1: The Steep Club is open | All, by group | Needs live signup page | Not started |
-| 1 | Thu 7 Jan | E2: What arrives in your box | Not yet subscribed | Needs confirmed box contents | Not started |
-| 2 | Mon 11 Jan | E3: Made for your kind of cup | Not yet subscribed, by group | Beginner guide, gift how-to, small-batch story | Not started |
-| 2 | Thu 14 Jan | E4: Your questions, answered | Not yet subscribed | Price, delivery, pausing, cancelling | Not started |
-| 3 | Mon 18 Jan | E5: Meet this month's tea | Not yet subscribed | A story about one tea | Not started |
-| 3 | Thu 21 Jan | E6: What is holding you back? | Not yet subscribed | Ask for a one-line reply | Not started |
-| 4 | Mon 25 Jan | E7: A gift for February | Gift buyers not yet subscribed | Only if delivery can arrive by 14 February | Not started |
-| 4 | Thu 28 Jan | E8: Come steep with us | Not yet subscribed | Warm final invitation of the launch month | Not started |
-| Ongoing | On signup | W1: Welcome to The Steep Club | New subscribers | Must be ready before 4 Jan | Not started |
+| Week | Date | Email | Purpose | Goes to | Notes | Status |
+|---|---|---|---|---|---|---|
+| Before | by 31 Dec | Setup and checks | n/a | n/a | Signup page, groups, tracking, all week 1 copy | Not started |
+| 1 | Mon 4 Jan | E1: The Steep Club is open | Announce the opening and invite people to subscribe | All, by group | Needs live signup page | Not started |
+| 1 | Thu 7 Jan | E2: What arrives in your box | Show what a subscriber receives | Not yet subscribed | Needs confirmed box contents | Not started |
+| 2 | Mon 11 Jan | E3: Made for your kind of cup | Show each group why the club suits them | Not yet subscribed, by group | Beginner guide, gift how-to, small-batch story | Not started |
+| 2 | Thu 14 Jan | E4: Your questions, answered | Answer practical questions that may stop people subscribing | Not yet subscribed | Price, delivery, pausing, cancelling | Not started |
+| 3 | Mon 18 Jan | E5: Meet this month's tea | Spark curiosity about the teas | Not yet subscribed | A story about one tea | Not started |
+| 3 | Thu 21 Jan | E6: What is holding you back? | Learn why interested people have not subscribed | Not yet subscribed | Ask for a one-line reply | Not started |
+| 4 | Mon 25 Jan | E7: A gift for February | Invite gift buyers to give the club for Valentine's Day | Gift buyers not yet subscribed | Only if delivery can arrive by 14 February | Not started |
+| 4 | Thu 28 Jan | E8: Come steep with us | Give a last invitation within the launch month | Not yet subscribed | Warm final invitation of the launch month | Not started |
+| Ongoing | On signup, from 4 Jan | W1: Welcome to The Steep Club | Welcome new subscribers | New subscribers | Must be ready before 4 Jan | Not started |
 
 Someone who never subscribes gets up to 8 emails (7 outside the gift group). If unsubscribes rise, drop E5 first.
 
