@@ -68,7 +68,7 @@ All are at the decision stage for an offer they have already shown interest in. 
 | Format | Short emails with one main call to action each |
 | Segmentation | Three group versions where the message differs; one shared version where it does not |
 | Effort | Medium: most of the work is writing |
-| Frequency | At most two emails per person per week |
+| Frequency | At most two emails per person per week, welcome email included. If a new subscriber has already had 2 emails that week (Mon to Sun), W1 waits and is sent the next Monday |
 | Follow-up | People who have subscribed stop receiving invitations and get the welcome email |
 
 ## 5. Content calendar
@@ -84,9 +84,9 @@ All are at the decision stage for an offer they have already shown interest in. 
 | 3 | Thu 21 Jan | E6: What is holding you back? | Learn why interested people have not subscribed | Not yet subscribed | Ask for a one-line reply | Not started |
 | 4 | Mon 25 Jan | E7: A gift for February | Invite gift buyers to give the club for Valentine's Day | Gift buyers not yet subscribed | Only if delivery can arrive by 14 February | Not started |
 | 4 | Thu 28 Jan | E8: Come steep with us | Give a last invitation within the launch month | Not yet subscribed | Warm final invitation of the launch month | Not started |
-| Ongoing | On signup, from 4 Jan | W1: Welcome to The Steep Club | Welcome new subscribers | New subscribers | Must be ready before 4 Jan | Not started |
+| Ongoing | On signup, from 4 Jan (see note) | W1: Welcome to The Steep Club | Welcome new subscribers | New subscribers | Sent on signup, unless the person already got 2 emails that week (Mon to Sun). Then it is sent the next Monday. Must be ready before 4 Jan | Not started |
 
-Someone who never subscribes gets up to 8 emails (7 outside the gift group). If unsubscribes rise, drop E5 first.
+Someone who never subscribes gets up to 8 emails (7 outside the gift group). Someone who subscribes gets the invitations sent before they sign up, then W1, and never more than 2 emails in any week. If unsubscribes rise, drop E5 first.
 
 ## 6. Content pieces needed
 
